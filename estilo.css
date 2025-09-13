@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.pill {
+  flex: 1; /* divide igualmente a tela */
+  height: 100vh;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.red {
+  background-color: red;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.pill:hover {
+  opacity: 0.8;
+}
+
+#resultado {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 100px;
+  font-weight: bold;
+  color: #00ff00;
+  display: none;
+}
+
+.disabled {
+  pointer-events: none;
+}
